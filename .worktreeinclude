@@ -1,0 +1,11 @@
+# .worktreeinclude — أنشأته أداة git-policy. ملفات التعليمات المستثناة من Git تُنسخ إلى كل worktree جديد:
+# ينسخها Claude Code في worktrees التي ينشئها، وخطّاف post-checkout العام في worktrees «git worktree add».
+# الصيغة صيغة .gitignore. لا تضع .claude/ كاملًا: الـworktrees نفسها داخل .claude/worktrees/.
+
+/CLAUDE.md
+/AGENTS.md
+/GEMINI.md
+/.claude/settings.json
+/.claude/skills/
+/.claude/agents/
+/.claude/commands/
